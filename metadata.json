@@ -1,0 +1,6 @@
+{
+  "name": "Mtalibani AI Studio",
+  "description": "Studio binafsi ya kisasa ya AI ya kutengeneza picha, posters, kuhariri picha, kuandika nyimbo, muziki, maelezo ya YouTube/TikTok na video.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<resources>
+    <string name="firestore_database_id" translatable="false">ai-studio-android-mtaliban-fd0e1534-2501-4b86-9288-09db99e4174d</string>
+    <string name="recaptcha_site_key" translatable="false">6Le9MUkuAAAAANfynWCCW6CCsai7ae_0EZVTtb82</string>
+</resources>
